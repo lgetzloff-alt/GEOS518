@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="690" viewBox="0 0 1180 690" font-family="Inter, DejaVu Sans, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2937"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2b6cb0"/></marker><marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/></marker><marker id="arrF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b45309"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7280"/></marker></defs>
+<rect width="1180" height="690" fill="white"/>
+<text x="20" y="26" font-size="13" fill="#1f2937" text-anchor="start" font-weight="700">Initial condition and observations</text>
+<text x="330" y="26" font-size="13" fill="#1f2937" text-anchor="start" font-weight="700">Stocks (FVS + FFE pools)</text>
+<text x="700" y="26" font-size="13" fill="#1f2937" text-anchor="start" font-weight="700">Weather and fire submodels</text>
+<text x="990" y="26" font-size="13" fill="#1f2937" text-anchor="start" font-weight="700">Outputs (SQLite)</text>
+<rect x="20" y="44" width="270" height="118" rx="8" fill="#eaf2fb" stroke="#2b6cb0" stroke-width="1.6"/>
+<text x="32" y="66" font-size="15" font-weight="600" fill="#2b6cb0">Inventory (initial condition)</text>
+<text x="32" y="85" font-size="12.5" fill="#4b5563">Tree list: species, DBH, height,</text>
+<text x="32" y="102" font-size="12.5" fill="#4b5563">crown ratio, live/dead, decay class</text>
+<text x="32" y="119" font-size="12.5" fill="#4b5563">Surface fuels by size class</text>
+<text x="32" y="136" font-size="12.5" fill="#4b5563">(FUELINIT, FUELSOFT)</text>
+<rect x="60" y="206" width="230" height="118" rx="8" fill="#e3f3ef" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="72" y="228" font-size="15" font-weight="600" fill="#0f766e">Observed trees (added here)</text>
+<text x="72" y="247" font-size="12.5" fill="#4b5563">Trees found dead in the</text>
+<text x="72" y="264" font-size="12.5" fill="#4b5563">2027-28 rechecks enter the</text>
+<text x="72" y="281" font-size="12.5" fill="#4b5563">list as snags; FFE predicts</text>
+<text x="72" y="298" font-size="12.5" fill="#4b5563">no flood deaths</text>
+<rect x="330" y="44" width="300" height="100" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="342" y="66" font-size="15" font-weight="600" fill="#1f2937">Live trees</text>
+<text x="342" y="85" font-size="12.5" fill="#4b5563">FVS growth, background mortality,</text>
+<text x="342" y="102" font-size="12.5" fill="#4b5563">regeneration (5-yr cycles)</text>
+<text x="342" y="119" font-size="12.5" fill="#4b5563">Crown fuels: CBD, CBH, cover</text>
+<rect x="400" y="222" width="190" height="100" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="412" y="244" font-size="15" font-weight="600" fill="#1f2937">Snags  S</text>
+<text x="412" y="263" font-size="12.5" fill="#4b5563">species x DBH class</text>
+<text x="412" y="280" font-size="12.5" fill="#4b5563">hard -&gt; soft (decay)</text>
+<text x="412" y="297" font-size="12.5" fill="#4b5563">fall rate f (SNAGFALL)</text>
+<rect x="330" y="400" width="300" height="118" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="342" y="422" font-size="15" font-weight="600" fill="#1f2937">Down woody fuels  W_j</text>
+<text x="342" y="441" font-size="12.5" fill="#4b5563">9 size classes, &lt; 0.25 in to &gt; 50 in</text>
+<text x="342" y="458" font-size="12.5" fill="#4b5563">each split hard / soft; litter</text>
+<text x="342" y="475" font-size="12.5" fill="#4b5563">first-order decay k_j (FUELDCAY)</text>
+<text x="342" y="492" font-size="12.5" fill="#4b5563">removed by consumption C_j</text>
+<rect x="330" y="590" width="300" height="72" rx="8" fill="#f3f4f6" stroke="#374151" stroke-width="1.6"/>
+<text x="342" y="612" font-size="15" font-weight="600" fill="#1f2937">Duff  D</text>
+<text x="342" y="631" font-size="12.5" fill="#4b5563">fed by a fraction of decayed wood</text>
+<text x="342" y="648" font-size="12.5" fill="#4b5563">(DUFFPROD)</text>
+<rect x="700" y="44" width="250" height="100" rx="8" fill="#e3f3ef" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="712" y="66" font-size="15" font-weight="600" fill="#0f766e">Weather + BDA wetting</text>
+<text x="712" y="85" font-size="12.5" fill="#4b5563">Fuel moisture by class and zone</text>
+<text x="712" y="102" font-size="12.5" fill="#4b5563">from measured gradient (MOISTURE)</text>
+<text x="712" y="119" font-size="12.5" fill="#4b5563">Wind, temperature, season</text>
+<rect x="700" y="180" width="250" height="214" rx="8" fill="#fdf1e3" stroke="#b45309" stroke-width="1.6"/>
+<text x="712" y="202" font-size="15" font-weight="600" fill="#b45309">Fire behavior</text>
+<text x="712" y="221" font-size="12.5" fill="#4b5563">Fuel model selection from</text>
+<text x="712" y="238" font-size="12.5" fill="#4b5563">surface fuels + cover type</text>
+<text x="712" y="255" font-size="12.5" fill="#4b5563">Surface fire: Rothermel (1972)</text>
+<text x="712" y="272" font-size="12.5" fill="#4b5563">Crown initiation: Van Wagner (1977)</text>
+<text x="712" y="289" font-size="12.5" fill="#4b5563">Torching / crowning index:</text>
+<text x="712" y="306" font-size="12.5" fill="#4b5563">Scott &amp; Reinhardt (2001)</text>
+<text x="712" y="323" font-size="12.5" fill="#4b5563">Simulated burn (SIMFIRE):</text>
+<text x="712" y="340" font-size="12.5" fill="#4b5563">wildfire or prescribed fire</text>
+<rect x="700" y="440" width="250" height="118" rx="8" fill="#fdf1e3" stroke="#b45309" stroke-width="1.6"/>
+<text x="712" y="462" font-size="15" font-weight="600" fill="#b45309">Fire effects (FOFEM)</text>
+<text x="712" y="481" font-size="12.5" fill="#4b5563">Tree mortality from bark</text>
+<text x="712" y="498" font-size="12.5" fill="#4b5563">thickness and crown scorch</text>
+<text x="712" y="515" font-size="12.5" fill="#4b5563">Consumption of litter, wood</text>
+<text x="712" y="532" font-size="12.5" fill="#4b5563">and duff</text>
+<rect x="990" y="44" width="170" height="514" rx="8" fill="#ffffff" stroke="#6b7280" stroke-width="1.6"/>
+<text x="1002" y="66" font-size="14" font-weight="600" fill="#6b7280">Tables</text>
+<text x="1002" y="85" font-size="12" fill="#4b5563">FVS_BurnReport</text>
+<text x="1016" y="102" font-size="12" fill="#4b5563">flame length,</text>
+<text x="1016" y="119" font-size="12" fill="#4b5563">fire type</text>
+<text x="1002" y="136" font-size="12" fill="#4b5563">FVS_Mortality</text>
+<text x="1016" y="153" font-size="12" fill="#4b5563">trees and BA killed</text>
+<text x="1002" y="170" font-size="12" fill="#4b5563">FVS_Consumption</text>
+<text x="1016" y="187" font-size="12" fill="#4b5563">fuel consumed</text>
+<text x="1002" y="204" font-size="12" fill="#4b5563">FVS_Fuels</text>
+<text x="1016" y="221" font-size="12" fill="#4b5563">tons/ac by class</text>
+<text x="1002" y="238" font-size="12" fill="#4b5563">FVS_SnagSum</text>
+<text x="1016" y="255" font-size="12" fill="#4b5563">snags/ac, hard/soft</text>
+<text x="1002" y="272" font-size="12" fill="#4b5563">FVS_StrClass</text>
+<text x="1016" y="289" font-size="12" fill="#4b5563">total canopy cover</text>
+<text x="1002" y="306" font-size="12" fill="#4b5563">FVS_PotFire</text>
+<text x="1002" y="323" font-size="12" fill="#4b5563">FVS_Summary2</text>
+<path d="M 290,92 L 328,92" fill="none" stroke="#2b6cb0" stroke-width="1.6" marker-end="url(#arrB)"/>
+<path d="M 40,162 L 40,470 L 328,470" fill="none" stroke="#2b6cb0" stroke-width="1.6" marker-end="url(#arrB)"/>
+<path d="M 495,144 L 495,220" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="487" y="166" font-size="12" fill="#1f2937" text-anchor="end" font-weight="400">mortality M(t)</text>
+<text x="487" y="182" font-size="11" fill="#4b5563" text-anchor="end" font-weight="400">background, fire</text>
+<path d="M 290,262 L 398,262" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrT)"/>
+<text x="300" y="254" font-size="11.5" fill="#0f766e" text-anchor="start" font-weight="400">measured</text>
+<path d="M 612,144 L 612,398" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="606" y="272" font-size="11.5" fill="#1f2937" text-anchor="middle" transform="rotate(-90 606 272)">crown + litter fall</text>
+<path d="M 495,322 L 495,398" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="503" y="366" font-size="12" fill="#1f2937" text-anchor="start" font-weight="400">snag fall  f S</text>
+<path d="M 480,518 L 480,588" fill="none" stroke="#1f2937" stroke-width="1.6" marker-end="url(#arr)"/>
+<text x="488" y="558" font-size="12" fill="#1f2937" text-anchor="start" font-weight="400">decay  k_j W_j  (rest lost as CO2)</text>
+<path d="M 825,144 L 825,178" fill="none" stroke="#0f766e" stroke-width="1.6" marker-end="url(#arrT)"/>
+<path d="M 630,120 L 668,120 L 668,214 L 698,214" fill="none" stroke="#b45309" stroke-width="1.6" marker-end="url(#arrF)"/>
+<text x="636" y="112" font-size="11" fill="#b45309" text-anchor="start" font-weight="400">canopy</text>
+<path d="M 630,420 L 668,420 L 668,360 L 698,360" fill="none" stroke="#b45309" stroke-width="1.6" marker-end="url(#arrF)"/>
+<text x="634" y="437" font-size="11" fill="#b45309" text-anchor="start" font-weight="400">surface</text>
+<path d="M 825,394 L 825,438" fill="none" stroke="#b45309" stroke-width="1.6" marker-end="url(#arrF)"/>
+<path d="M 700,500 L 632,500" fill="none" stroke="#b45309" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrF)"/>
+<text x="696" y="492" font-size="10.5" fill="#b45309" text-anchor="end" font-weight="400">consumed</text>
+<path d="M 950,290 L 988,290" fill="none" stroke="#6b7280" stroke-width="1.6" marker-end="url(#arrG)"/>
+<path d="M 950,500 L 988,500" fill="none" stroke="#6b7280" stroke-width="1.6" marker-end="url(#arrG)"/>
+<rect x="720" y="600" width="16" height="12" fill="#eaf2fb" stroke="#2b6cb0"/>
+<text x="742" y="610" font-size="12" fill="#4b5563" text-anchor="start" font-weight="400">inputs and forcings</text>
+<rect x="900" y="600" width="16" height="12" fill="#e3f3ef" stroke="#0f766e" stroke-dasharray="4 3"/>
+<text x="922" y="610" font-size="12" fill="#4b5563" text-anchor="start" font-weight="400">added for this study</text>
+<rect x="720" y="624" width="16" height="12" fill="#f3f4f6" stroke="#374151"/>
+<text x="742" y="634" font-size="12" fill="#4b5563" text-anchor="start" font-weight="400">stocks (storage)</text>
+<rect x="900" y="624" width="16" height="12" fill="#fdf1e3" stroke="#b45309"/>
+<text x="922" y="634" font-size="12" fill="#4b5563" text-anchor="start" font-weight="400">fire submodels</text>
+<text x="720" y="662" font-size="11.5" fill="#4b5563" text-anchor="start" font-weight="400" font-style="italic">FFE-FVS keywords that set each process are in parentheses.</text>
+</svg>
