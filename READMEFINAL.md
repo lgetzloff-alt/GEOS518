@@ -149,7 +149,7 @@ Fairfax, E., Whipple, A., Wheaton, J. M., Osorio, B., Miller, J., Kirksey, K., P
 
 FVS Staff. (2008, revised frequently). *Central Idaho (CI) variant overview—Forest Vegetation Simulator* (Internal Report). USDA Forest Service, Forest Management Service Center.
 
-Getzloff, L., et al. (2026). *[Poster title]* (Paper No. 36-1) [Poster]. Geological Society of America Annual Meeting.
+Getzloff, L., et al. (2026). *Fire Fuel or Salmonid Shade? A Co-Management Approach to Evaluating Tradeoffs Between Wetland Canopy Cover and Conifer Fuel Connectivity* (Paper No. 36-1) [Poster]. Geological Society of America Annual Meeting.
 
 Hansen, E. M., Johnson, M. C., Bentz, B. J., Vandygriff, J. C., & Munson, A. S. (2015). Fuel loads and simulated fire behavior in "old-stage" beetle-infested ponderosa pine of the Colorado Plateau. *Forest Science*, *61*(4), 644–664. https://doi.org/10.5849/forsci.14-081
 
