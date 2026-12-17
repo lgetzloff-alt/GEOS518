@@ -38,7 +38,7 @@ Here $S$ is snag mass and $M$ is mortality input, background or fire-caused; tre
 
 ![Figure 1](figures/fig1_ffe_structure.png)
 
-*Figure 1. Storage–flux structure of FFE-FVS as applied in this study. Pools, fluxes and submodels follow the model documentation (Reinhardt & Crookston, 2003; Rebain, 2010). Dashed boxes mark what this study adds: measured moisture by zone and trees observed dead after flooding. Figure by the author, adapted from those sources.*
+*Figure 1. Storage–flux structure of FFE-FVS as applied in this study. Pools, fluxes and submodels follow the model documentation (Reinhardt & Crookston, 2003; Rebain, 2010). Dashed boxes mark what this study adds: measured moisture by zone and trees observed dead after flooding. Figure by myself and Claude, adapted from those sources.*
 
 ## 3. Data Needs
 
